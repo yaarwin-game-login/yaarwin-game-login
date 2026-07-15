@@ -1,0 +1,1 @@
+console.log('Yaar Win Game site loaded');
